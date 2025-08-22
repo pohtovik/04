@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title><!--seo-title--></title>
+    <meta name="description" content="<!--seo-description-->">
+    <!--hreflang-tags-->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css" integrity="sha512-1ycn6IcaQQ40/MKBW2W4Rhis/DbILU74C1vSrLJxCq57o941Ym01SwNsOMqvEBFlcgUa6xLiPY/NS5R+E6ztJQ==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link href="https://fonts.googleapis.com/icon?family=Material+Icons+Outlined" rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Lora:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+      :root {
+        --wc-bg-from: #F4F7FB; --wc-bg-to: #E5E7EB; --wc-text-primary: #111827; --wc-text-secondary: #6B7280; --wc-text-strong: #111827; --wc-text-header: #111827; --wc-accent-primary: #F59E0B; --wc-accent-primary-hover: #D97706; --wc-accent-secondary: #F3F4F6; --wc-accent-step: #F59E0B; --wc-card-bg: #FFFFFF; --wc-card-border: rgba(0, 0, 0, 0.08); --wc-card-shadow: 0 10px 30px rgba(0, 0, 0, 0.05); --wc-input-bg: #FFFFFF; --wc-input-border: #D1D5DB; --wc-input-focus-ring: var(--wc-accent-primary); --wc-input-span-bg: #F3F4F6; --wc-picker-bg: #FFFFFF; --wc-picker-bg-rgb: 255, 255, 255; --wc-picker-text-default: var(--wc-text-secondary); --wc-picker-text-selected: var(--wc-text-strong); --wc-picker-highlight-bg: rgba(245, 158, 11, 0.1); --wc-picker-highlight-border: rgba(245, 158, 11, 0.4); --wc-result-best-bg: rgba(34, 197, 94, 0.15); --wc-result-good-bg: rgba(234, 179, 8, 0.15); --wc-result-bad-bg: rgba(239, 68, 68, 0.15); --indicator-good-color: #22C55E; --indicator-ok-color: #EAB308; --indicator-bad-color: #EF4444; --wc-header-bg-rgb: 255, 255, 255; --card-shadow: 0 4px 10px rgba(0, 0, 0, 0.05); --card-shadow-hover: 0 8px 20px rgba(0, 0, 0, 0.1); --card-border: 1px solid transparent; --card-border-hover: 1px solid transparent;
+      }
+      :root.dark {
+        --wc-bg-from: #211E3B; --wc-bg-to: #0D0B1A; --wc-text-primary: #A9A5D3; --wc-text-secondary: #8b87b3; --wc-text-strong: #FFFFFF; --wc-text-header: #EAE8FF; --wc-accent-primary: #7B61FF; --wc-accent-primary-hover: #937FFF; --wc-accent-secondary: #302D52; --wc-accent-step: #E5B84A; --wc-card-bg: rgba(26, 24, 46, 0.8); --wc-card-border: rgba(255, 255, 255, 0.1); --wc-card-shadow: 0 10px 30px rgba(0, 0, 0, 0.3); --wc-input-bg: #211E3B; --wc-input-border: #413E6B; --wc-input-focus-ring: var(--wc-accent-primary); --wc-input-span-bg: #302D52; --wc-picker-bg: #1A182E; --wc-picker-bg-rgb: 26, 24, 46; --wc-picker-highlight-bg: rgba(123, 97, 255, 0.15); --wc-picker-highlight-border: rgba(123, 97, 255, 0.5); --wc-result-best-bg: rgba(123, 97, 255, 0.25); --wc-result-good-bg: rgba(70, 66, 110, 0.5); --wc-result-bad-bg: rgba(48, 45, 82, 0.6); --indicator-good-color: #55f7a0; --indicator-ok-color: #E5B84A; --indicator-bad-color: #f75577; --wc-header-bg-rgb: 13, 11, 26; --card-shadow: none; --card-shadow-hover: 0 0 25px rgba(123, 97, 255, 0.35); --card-border: 1px solid rgba(255, 255, 255, 0.1); --card-border-hover: 1px solid rgba(255, 255, 255, 0.25);
+      }
+      body { background-color: var(--wc-bg-to); background-image: linear-gradient(135deg, var(--wc-bg-from) 0%, var(--wc-bg-to) 100%); color: var(--wc-text-primary); font-family: 'Inter', sans-serif; -webkit-font-smoothing: antialiased; -moz-osx-font-smoothing: grayscale; line-height: 1.6; transition: background-color 0.3s ease-in-out, color 0.3s ease-in-out; }
+      #root { min-height: 100vh; width: 100%; }
+      h1, h2, h3, h4, h5, h6, .font-lora { font-family: 'Lora', serif; }
+      .no-scrollbar::-webkit-scrollbar { display: none; }
+      .no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+      @keyframes fadeIn { from { opacity: 0; } to { opacity: 1; } }
+      @keyframes fadeOut { from { opacity: 1; } to { opacity: 0; } }
+      @keyframes slideInUp { from { opacity: 0; transform: translateY(20px); } to { opacity: 1; transform: translateY(0); } }
+      @keyframes card-fly-in { from { opacity: 0; transform: scale(0.95) translateY(10px); } to { opacity: 1; transform: scale(1) translateY(0); } }
+      @keyframes button-pop { from { transform: scale(0.8); opacity: 0; } to { transform: scale(1); opacity: 1; } }
+      .view-fade-in { animation: fadeIn 0.4s ease-out forwards; }
+      .view-fade-out { animation: fadeOut 0.4s ease-out forwards; }
+      .view-slide-in-up { animation: slideInUp 0.4s ease-out forwards; }
+      .animate-card-fly-in { opacity: 0; animation: card-fly-in 0.4s ease-out forwards; }
+      .animate-button-pop { animation: button-pop 0.2s ease-out; }
+      .main-nav { background-color: transparent; border-color: transparent; transition: background-color 0.3s ease, border-color 0.3s ease, box-shadow 0.3s ease; }
+      .main-nav.header--scrolled { background-color: rgba(var(--wc-header-bg-rgb), 0.8); -webkit-backdrop-filter: blur(10px); backdrop-filter: blur(10px); border-bottom: 1px solid var(--wc-card-border); box-shadow: 0 1px 3px rgba(0,0,0,0.02), 0 2px 8px rgba(0,0,0,0.04); }
+      :root.dark .main-nav.header--scrolled { box-shadow: 0 1px 3px rgba(0,0,0,0.1), 0 2px 8px rgba(0,0,0,0.2); }
+      .result-card { border: var(--card-border); box-shadow: var(--card-shadow); transition: transform 0.25s ease-out, box-shadow 0.25s ease-out, border-color 0.25s ease-out; }
+      .result-card__content { transition: transform 0.25s ease-out; }
+      .result-card:hover { transform: scale(1.02); box-shadow: var(--card-shadow-hover); border: var(--card-border-hover); }
+      .result-card:hover .result-card__content { transform: scale(1.04); }
+    </style>
+    <script>
+      (function() {
+        try {
+          var theme = localStorage.getItem('sleep-calculator-theme');
+          var root = document.documentElement;
+          if (theme === 'dark') {
+            root.classList.add('dark');
+          } else if (theme === 'light') {
+            root.classList.remove('dark');
+          } else {
+            var hour = new Date().getHours();
+            if (hour >= 19 || hour < 7) {
+              root.classList.add('dark');
+            } else {
+              root.classList.remove('dark');
+            }
+          }
+        } catch (e) {}
+      })();
+    </script>
+<script type="importmap">
+{
+  "imports": {
+    "react/": "https://esm.sh/react@^19.1.1/",
+    "react": "https://esm.sh/react@^19.1.1",
+    "react-dom/": "https://esm.sh/react-dom@^19.1.1/",
+    "@vitejs/plugin-react": "https://esm.sh/@vitejs/plugin-react@^5.0.1",
+    "vite": "https://esm.sh/vite@^7.1.3",
+    "url": "https://esm.sh/url@^0.11.4",
+    "process": "https://esm.sh/process@^0.11.10",
+    "fs": "https://esm.sh/fs@^0.0.1-security",
+    "path": "https://esm.sh/path@^0.12.7"
+  }
+}
+</script>
+<link rel="stylesheet" href="/index.css">
+</head>
+<body>
+    <div id="root"><!--app-html--></div>
+    <!--initial-data-->
+    <script type="module" src="/src/entry-client.tsx"></script>
+<script type="module" src="/index.tsx"></script>
+</body>
+</html>
